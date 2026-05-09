@@ -1,4 +1,5 @@
 # 🚀 Agentic RAG Pipeline
+![Alt Text](image.png)
 
 A sophisticated RAG (Retrieval-Augmented Generation) system that processes PDFs, extracts text and images, and provides intelligent query responses using semantic search and AI-powered summaries.
 
